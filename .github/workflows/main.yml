@@ -1,0 +1,11 @@
+name: awscli-version-check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-awscli:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo AWS CLI version
+        run: aws --version
